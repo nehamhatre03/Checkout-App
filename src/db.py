@@ -6,7 +6,7 @@ def get_connection():
     conn = mysql.connect(
         host="localhost",
         user="root",
-        password="nm2003"
+        password="password"
     )
     cursor = conn.cursor()
 
@@ -18,7 +18,7 @@ def get_connection():
     conn = mysql.connect(
         host="localhost",
         user="root",
-        password="nm2003",
+        password="password",
         database="checkout_app"
     )
     return conn
